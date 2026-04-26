@@ -1,0 +1,16 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Python (gerador build.py)
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
